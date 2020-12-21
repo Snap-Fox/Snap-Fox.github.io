@@ -1,37 +1,25 @@
-Welcome to Glitch
-=================
 
-Click `Show` in the header to see your app live. Updates to your code will instantly deploy and update live.
+ <a href="https://addons.mozilla.org/en-GB/firefox/addon/snapfox/"><img src="https://img.shields.io/badge/Download-on%20Firefox-blueviolet?style=flat-square&logo=firefox"> </a><img alt="GitHub" src="https://img.shields.io/github/license/Snap-Fox/SnapFox?style=flat-square"><img alt="Github" src="https://img.shields.io/badge/bage-vertified-sucsess?style=flat-square">
 
-**Glitch** is the friendly community where you'll build the app of your dreams. Glitch lets you instantly create, remix, edit, and host an app, bot or site, and you can invite collaborators or helpers to simultaneously edit code with you.
+# SnapFox
+en extention for Snap on FireFox
 
-Find out more [about Glitch](https://glitch.com/about).
+# Guide
+
+## Install
+You can **only** install SnapFox on https://addons.mozilla.org for Firefox only
+
+ <a href="https://addons.mozilla.org/en-GB/firefox/addon/snapfox/"><img src="https://img.shields.io/badge/Download-on%20Firefox-blueviolet?style=flat-square&logo=firefox"> </a>
+ 
+## Usage
+You can **only** use SnapFox on https://snap.berkeley.edu/
+
+# Updates
+
+Dark mode is now live in `v1.1`!
+
+<img src="https://d1eo0ig0pi5tcs.cloudfront.net/optimized/2X/2/204d569c9e8a0202fce800289f58e0c2750ca78d_2_345x177.jpeg" width="400">
 
 
-Your Project
-------------
-
-### ← README.md
-
-That's this file, where you can tell people what your cool website does and how you built it.
-
-### ← index.html
-
-Where you'll write the content of your website. 
-
-### ← style.css
-
-CSS files add styling rules to your content.
-
-### ← script.js
-
-If you're feeling fancy you can add interactivity to your site with JavaScript.
-
-### ← assets
-
-Drag in `assets`, like images or music, to add them to your project
-
-Made by [Glitch](https://glitch.com/)
--------------------
-
-\ ゜o゜)ノ
+# Disclaimer
+SnapFox is not endorsed or created by Snap<em>!</em> itself.

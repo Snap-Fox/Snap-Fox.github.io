@@ -1,28 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>Hello!</title>
-    
-    <!-- import the webpage's stylesheet -->
-    <link rel="stylesheet" href="/style.css">
-    
-    <!-- import the webpage's javascript file -->
-    <script src="/script.js" defer></script>
-  </head>  
-  <body>
-    <h1>Hi there!</h1>
-    
-    <p>
-      I'm your cool new webpage. Made with <a href="https://glitch.com">Glitch</a>!
-    </p>
-
-    <!-- include the Glitch button to show what the webpage is about and
-          to make it easier for folks to view source and remix -->
-    <div class="glitchButton" style="position:fixed;top:20px;right:20px;"></div>
-    <script src="https://button.glitch.me/button.js" defer></script>
-  </body>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Snapinator</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link href="https://fonts.googleapis.com/css?family=Inconsolata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div><img src="https://raw.githubusercontent.com/Snap-Fox/SnapFox/main/SnapFox.png" height="120"></div>
+    <p>&nbsp;SnapFox</p>
+  </header>
+  <main>
+    <div class="box">
+      <p>
+        Is Snap<i>!</i> buring your eyes to toast?<br>
+        Is Snap<i>!</i> 's projects too slow?<br>
+        Well SnapFox has you covered! It gives a nice dark theme and tries to fasten up the projects!
+        
+      </p>
+    </div>
+    <div id="js-box" class="box"></div>
+    <noscript>
+      <div class="box">
+        <p>Sorry this site needs javascript to be able to run.</p>
+      </div>
+    </noscript>
+    <div class="box">
+      <h1>Credits</h1>
+      <p>
+        <a href="https://github.com/djsrv">Dylan Servilla</a> for the website
+        inspired by the original Snapin8r by <a href="https://github.com/kach">Kartik Chandra</a>.
+      </p>
+      <p>
+        Snapinator is <a href="https://www.gnu.org/philosophy/free-sw.en.html">free software</a>, and you can
+        view its <a href="https://github.com/djsrv/snapinator">source code</a> on GitHub.</a>
+        It depends on numerous other free/open source projects, including <a href="https://stuk.github.io/jszip/">JSZip</a>,
+        <a href="https://preactjs.com/">Preact</a>, and parts of Scratch 3.0.
+      </p>
+      <p>
+        Snapinator couldn't exist without Scratch or Snap<i>!</i> &#128155;
+      </p>
+    </div>
+  </main>
+  <script src="bin/snapinator_app.bundle.js"></script>
+</body>
 </html>
