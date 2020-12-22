@@ -14,7 +14,10 @@ function endloa(){
   s.style = "display: none;";
 }
 
+add("js-box-usage", "" , "display:none;");
+
 setTimeout(function() {
+  
   add("js-box-load", "Preparing files...", "");
 }, 1000);
 
@@ -28,25 +31,27 @@ setTimeout(function() {
   settext += '<a href="https://addons.mozilla.org/en-GB/firefox/addon/snapfox/"><img src="https://img.shields.io/github/v/release/snap-fox/snapfox?label=Download&logo=firefox&style=flat-square"> </a>'
   settext += '<a href="https://github.com/Snap-Fox/SnapFox/releases/latest"><img alt="GitHub release" src="https://img.shields.io/github/v/release/snap-fox/snapfox?label=Download&logo=github&style=flat-square"></a>'
   
-  var usagetext = ''
+  var usagetext = '<h2 id="guide">Guide</h2><h3 id="install">Install</h3><p>You can <strong>only</strong> install SnapFox on <a href="https://addons.mozilla.org">https://addons.mozilla.org</a> for Firefox only</p><h3 id="usage">Usage</h3><p>You can <strong>only</strong> use SnapFox on <a href="https://snap.berkeley.edu/">https://snap.berkeley.edu/</a></p><h2 id="updates">Updates</h2><p>Dark mode is now live in <code>v1.1</code>!</p><p><img src="https://addons.cdn.mozilla.net/user-media/previews/full/249/249067.png?modified=1608109037" width="600"></p>'
   
   add("js-box-download", settext, "display: inline;");
   add("js-box-load", "", "display: none;");
   
   setTimeout(function() {
-  add("js-box-usage", "Downloading text...", "");
+  add("js-box-usage", "Downloading text...", "display: inline;");
 }, 1000);
 
 setTimeout(function() {
-  add("js-box-usage", "Done!", "");
+  add("js-box-usage", "Done!", "display: inline;");
 }, 2000);
   
   setTimeout(function() {
-  add("js-box-usage", "!", "");
-}, 2000);
+  add("js-box-usage", usagetext , "display: inline;");
+    endloa()
+}, 3000);
   
   
-  endloa()
+  
+  
 }, 3000);
 
 
