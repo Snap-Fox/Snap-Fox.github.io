@@ -9,7 +9,10 @@ function add(id, text, style) {
   s.innerHTML = text;
   s.style = style;
 }
-function endloa(){}
+function endloa(){
+  var s = document.getElementById("load");
+  s.style = "display: none;";
+}
 
 setTimeout(function() {
   add("js-box-before", "Preparing files...", "");
