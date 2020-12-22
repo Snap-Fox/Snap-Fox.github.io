@@ -24,7 +24,6 @@ p:first-child {
 a:link,
 a:visited {
   color: #0000ee;
- 
 }
 
 header {
@@ -96,9 +95,13 @@ main {
   display: none;
 }
 
-
 .icn-spinner {
   animation: spin-animation 0.5s infinite;
+  display: inline-block;
+}
+
+.icn-spinner-e {
+  animation: spin-animatione 0.6s infinite;
   display: inline-block;
 }
 
@@ -108,5 +111,14 @@ main {
   }
   100% {
     transform: rotate(359deg);
+  }
+}
+
+@keyframes spin-animatione {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(1turn);
   }
 }

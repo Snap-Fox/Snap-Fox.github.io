@@ -33,8 +33,3 @@ setTimeout(function() {
 }, 3000);
 
 
-$(document).ready(function() {
-  $('.js-spin').ready(function() {
-    $(this).addClass('icn-spinner') //remove class to stop animation
-  });
-});
