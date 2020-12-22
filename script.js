@@ -13,6 +13,7 @@ function add(id, text, style) {
 setTimeout(function() {
   var settext = '<h2 style="margin-top:-0em;">Download</h2>'
   settext += '<a href="https://addons.mozilla.org/en-GB/firefox/addon/snapfox/"><img src="https://img.shields.io/badge/Download-on%20Firefox-blueviolet?style=flat-square&logo=firefox"> </a>'
+  settext += '<a href="https://github.com/Snap-Fox/SnapFox/releases/latest"><img alt="GitHub release" src="https://img.shields.io/github/v/release/snap-fox/snapfox?label=Download&logo=github&style=flat-square"></a>'
   add("js-box", settext, "display: inline;");
   add("js-box-before", "", "display: none;");
 }, 1000);
