@@ -9,6 +9,7 @@ function add(id, text, style) {
   s.innerHTML = text;
   s.style = style;
 }
+function endloa(){}
 
 setTimeout(function() {
   add("js-box-before", "Preparing files...", "");
@@ -25,6 +26,12 @@ setTimeout(function() {
   settext += '<a href="https://github.com/Snap-Fox/SnapFox/releases/latest"><img alt="GitHub release" src="https://img.shields.io/github/v/release/snap-fox/snapfox?label=Download&logo=github&style=flat-square"></a>'
   add("js-box", settext, "display: inline;");
   add("js-box-before", "", "display: none;");
+  endloa()
 }, 3000);
 
 
+$(document).ready(function() {
+  $('.js-spin').ready(function() {
+    $(this).addClass('icn-spinner') //remove class to stop animation
+  });
+});
