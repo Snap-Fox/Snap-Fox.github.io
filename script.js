@@ -39,7 +39,7 @@ setTimeout(function() {
   add("js-box-load", "", "display: none;");
   
   setTimeout(function() {
-  add("js-box-usage", "Downloading text...", "display: inline;");
+  add("js-box-usage", "Downloading README.md...", "display: inline;");
 }, 1000);
 
 setTimeout(function() {
