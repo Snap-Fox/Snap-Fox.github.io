@@ -172,22 +172,3 @@ main {
 
 
         
-html {
-    --scrollbarBG: #333333;
-    --thumbBG: #ffffff44;
-  }
-  body::-webkit-scrollbar {
-    width: 13px !important;
-  }
-  body {
-    scrollbar-width: thin !important;
-    scrollbar-color: var(--thumbBG) var(--scrollbarBG) !important;
-  }
-  body::-webkit-scrollbar-track {
-    background: var(--scrollbarBG) !important;
-  }
-  body::-webkit-scrollbar-thumb {
-    background-color: var(--thumbBG) !important;
-    border-radius: 1000px !important;
-    border: 3px solid var(--scrollbarBG) !important;
-  }
