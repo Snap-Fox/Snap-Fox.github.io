@@ -9,6 +9,7 @@
   <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
   <script src="scriptnew.js" defer></script>
   <noscript><meta http-equiv="refresh" content="0; url=https://snapfox.glitch.me/no-js.html" /></noscript>
+  <script src="ads.js"></script>
 </head>
 <body>
   <header>
@@ -38,8 +39,8 @@
     </div>
     
     <center>
-    <iframe id="daniel4ScratchAdvert"></iframe>
-<script src="https://daniel4-scratch.is-a.dev/adverts/assets/scripts/embed.js"></script>
+    <div id="detect"><iframe id="daniel4ScratchAdvert"></iframe>
+      <script src="https://daniel4-scratch.is-a.dev/adverts/assets/scripts/embed.js"></script></div>
   </center>
   
   <div class="box">
@@ -55,4 +56,10 @@
     
   </main>
 </body>
+  <script>
+  if( window.canRunAds === undefined ){
+    document.getElementById("detect").innerHTML = "<div class='box'>Pls disable ur ad blocker :( these ads are nonprofit</div>"
+  }
+    console.log(document.getElementById("daniel4ScratchAdvert").innerHTML)
+  </script>
 </html>
